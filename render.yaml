@@ -1,14 +1,14 @@
-# One-click deploy to Render: New > Blueprint, point it at this repository.
+
+# Free deployment of LedgerLens on Render
+
 services:
   - type: web
-    name: ap-workbench
+    name: ledgerlens
     runtime: docker
-    plan: starter          # the free plan works, but sleeps after inactivity
-    healthCheckPath: /api/metrics
+    plan: free
+    healthCheckPath: /api/stats
     envVars:
       - key: STORAGE_DIR
         value: /data
-    disk:
-      name: apworkbench-data
-      mountPath: /data
-      sizeGB: 1
+      - key: EXTRACTION_BACKEND
+        value: heuristic

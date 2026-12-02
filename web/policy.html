@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Workbench — policy</title>
+<link rel="stylesheet" href="/static/ap.css">
+</head>
+<body>
+<div class="chrome">
+  <div class="logo">AP Workbench<em>risk policy</em></div>
+  <nav>
+    <a href="/">Board</a>
+    <a href="/workbench">Workbench</a>
+    <a href="/policy" class="on">Policy</a>
+  </nav>
+  <div class="right"><span class="pill" id="pv">policy …</span></div>
+</div>
+
+<div class="page" style="max-width:1080px">
+  <div class="panels" style="margin-top:0">
+    <div class="panel">
+      <h2 class="sec">Signal weights</h2>
+      <p style="font-size:12px;color:var(--muted);margin:0 0 14px">
+        Each signal contributes a fixed weight when it fires. Three weak anomalies
+        on one document is itself the anomaly — that is what a weighted model
+        catches and an independent rule table does not.
+      </p>
+      <div class="policyform" id="weights"></div>
+    </div>
+    <div class="panel">
+      <h2 class="sec">Bands</h2>
+      <p style="font-size:12px;color:var(--muted);margin:0 0 14px">
+        Where each band starts. Drag a threshold and the strip below re-colours to
+        show where every document processed so far would have landed.
+      </p>
+      <div class="policyform" id="bands"></div>
+      <div class="preview" id="preview"></div>
+      <div class="scaleline" style="margin-top:5px"><span>0</span><span>100+</span></div>
+
+      <h2 class="sec" style="margin-top:22px">Hard overrides</h2>
+      <label style="display:flex;gap:9px;align-items:flex-start;font-size:12.5px;margin-bottom:9px">
+        <input type="checkbox" id="ov-bank" style="margin-top:3px">
+        <span><b>A bank-detail mismatch always blocks</b><br>
+        <small style="color:var(--faint)">Whatever the total score. This is a fraud control,
+        not a quality control.</small></span>
+      </label>
+      <label style="display:flex;gap:9px;align-items:flex-start;font-size:12.5px">
+        <input type="checkbox" id="ov-vendor" style="margin-top:3px">
+        <span><b>An unapproved vendor never reaches Ready to post</b><br>
+        <small style="color:var(--faint)">Even when every other signal is clear.</small></span>
+      </label>
+
+      <div style="margin-top:18px;display:flex;gap:8px">
+        <button class="btn primary" id="save">Save policy</button>
+        <button class="btn" id="revert">Revert</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h2 class="sec">The twelve signals</h2>
+    <table class="t"><thead><tr><th>Code</th><th>Signal</th><th>Raised when</th></tr></thead>
+      <tbody id="sigtable"></tbody></table>
+    <p style="font-size:12px;color:var(--muted);margin:14px 0 0">
+      A confirmed duplicate sits outside this model entirely. It is not a risk, it
+      is a stop — and the database enforces it with a partial unique index on
+      vendor plus invoice number, so no code path can post one.
+    </p>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/static/policy.js"></script>
+</body>
+</html>

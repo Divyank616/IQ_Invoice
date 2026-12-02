@@ -1,0 +1,111 @@
+[
+  {
+    "po_number": "PO-7781", "vendor_id": "V-201", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-02", "buyer": {"name": "R. Menon", "email": "rmenon@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "FRT-LH-01", "description": "Line haul Mumbai to Surat",
+       "qty_ordered": 10, "uom": "TRIP", "unit_price": 5200.00, "qty_received": 10,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7835", "vendor_id": "V-202", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-05", "buyer": {"name": "S. Kulkarni", "email": "skulkarni@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "STA-LAF-02", "description": "Lever arch files 70mm",
+       "qty_ordered": 80, "uom": "EA", "unit_price": 185.00, "qty_received": 80,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7840", "vendor_id": "V-203", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-08", "buyer": {"name": "D. Souza", "email": "dsouza@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "TLG-DRL-11", "description": "Carbide drill bits 8mm",
+       "qty_ordered": 50, "uom": "EA", "unit_price": 420.00, "qty_received": 50,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7820", "vendor_id": "V-204", "currency": "INR", "status": "open",
+    "issued_on": "2026-02-01", "buyer": {"name": "R. Menon", "email": "rmenon@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "FM-MTH-02", "description": "Monthly facility management February",
+       "qty_ordered": 1, "uom": "MONTH", "unit_price": 88000.00, "qty_received": 1,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7792", "vendor_id": "V-202", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-20", "buyer": {"name": "S. Kulkarni", "email": "skulkarni@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "STA-A4-75", "description": "A4 copier paper 75gsm",
+       "qty_ordered": 150, "uom": "REAM", "unit_price": 260.00, "qty_received": 150,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7804", "vendor_id": "V-203", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-25", "buyer": {"name": "D. Souza", "email": "dsouza@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "TLG-CNC-44", "description": "CNC insert tooling set",
+       "qty_ordered": 8, "uom": "SET", "unit_price": 7450.00, "qty_received": 8,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0},
+      {"line_no": 2, "sku": "TLG-RGR-09", "description": "Tool regrinding service",
+       "qty_ordered": 20, "uom": "EA", "unit_price": 480.00, "qty_received": 20,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7809", "vendor_id": "V-203", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-26", "buyer": {"name": "D. Souza", "email": "dsouza@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "WSH-CON-01", "description": "Workshop consumables assortment",
+       "qty_ordered": 1, "uom": "LOT", "unit_price": 15000.00, "qty_received": 1,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7815", "vendor_id": "V-204", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-01", "buyer": {"name": "R. Menon", "email": "rmenon@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "FM-MTH-03", "description": "Monthly facility management March",
+       "qty_ordered": 1, "uom": "MONTH", "unit_price": 88000.00, "qty_received": 1,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7826", "vendor_id": "V-201", "currency": "INR", "status": "open",
+    "issued_on": "2026-03-30", "buyer": {"name": "R. Menon", "email": "rmenon@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "FRT-LH-04", "description": "Line haul Mumbai to Pune",
+       "qty_ordered": 6, "uom": "TRIP", "unit_price": 4800.00, "qty_received": 6,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0},
+      {"line_no": 2, "sku": "FRT-DET-02", "description": "Detention charges",
+       "qty_ordered": 4, "uom": "HR", "unit_price": 650.00, "qty_received": 4,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0},
+      {"line_no": 3, "sku": "FRT-PAL-07", "description": "Pallet handling",
+       "qty_ordered": 20, "uom": "EA", "unit_price": 310.00, "qty_received": 20,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  },
+  {
+    "po_number": "PO-7846", "vendor_id": "V-201", "currency": "INR", "status": "open",
+    "issued_on": "2026-04-02", "buyer": {"name": "R. Menon", "email": "rmenon@meridian.example"},
+    "tolerance": {"pct": 2.0, "absolute": 500.0},
+    "lines": [
+      {"line_no": 1, "sku": "FRT-LH-09", "description": "Line haul Pune to Nagpur",
+       "qty_ordered": 5, "uom": "TRIP", "unit_price": 6100.00, "qty_received": 5,
+       "qty_invoiced": 0, "tax_rate_pct": 18.0}
+    ]
+  }
+]

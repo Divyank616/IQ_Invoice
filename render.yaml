@@ -1,0 +1,14 @@
+# One-click deploy to Render: New > Blueprint, point it at this repository.
+services:
+  - type: web
+    name: ap-workbench
+    runtime: docker
+    plan: starter          # the free plan works, but sleeps after inactivity
+    healthCheckPath: /api/metrics
+    envVars:
+      - key: STORAGE_DIR
+        value: /data
+    disk:
+      name: apworkbench-data
+      mountPath: /data
+      sizeGB: 1

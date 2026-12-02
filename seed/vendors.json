@@ -1,0 +1,52 @@
+[
+  {
+    "vendor_id": "V-201", "legal_name": "Brightpath Logistics Pvt Ltd",
+    "aliases": ["Brightpath Logistics", "Brightpath"],
+    "tax_id": "27AABCB4411K1Z3", "status": "approved", "payment_terms": "NET30",
+    "default_currency": "INR", "domains": ["brightpath.example"],
+    "bank": {"account_last4": "4417", "ifsc": "HDFC0001882",
+             "holder_name": "Brightpath Logistics Pvt Ltd", "verified_on": "2025-08-12"},
+    "bank_history": [{"account_last4": "4417", "changed_on": "2025-08-12"}],
+    "buyer_email": "rmenon@meridian.example"
+  },
+  {
+    "vendor_id": "V-202", "legal_name": "Caraway Stationers LLP",
+    "aliases": ["Caraway Stationers", "Caraway"],
+    "tax_id": "29AADCC7762M1Z8", "status": "approved", "payment_terms": "NET45",
+    "default_currency": "INR", "domains": ["caraway.example"],
+    "bank": {"account_last4": "2290", "ifsc": "ICIC0004410",
+             "holder_name": "Caraway Stationers LLP", "verified_on": "2025-06-30"},
+    "bank_history": [{"account_last4": "2290", "changed_on": "2025-06-30"}],
+    "buyer_email": "skulkarni@meridian.example"
+  },
+  {
+    "vendor_id": "V-203", "legal_name": "Meridian Tooling Works",
+    "aliases": ["Meridian Tooling", "MTW"],
+    "tax_id": "24AAECM3390P1Z1", "status": "approved", "payment_terms": "NET30",
+    "default_currency": "INR", "domains": ["mtooling.example"],
+    "bank": {"account_last4": "7731", "ifsc": "AXIS0000912",
+             "holder_name": "Meridian Tooling Works", "verified_on": "2025-11-02"},
+    "bank_history": [{"account_last4": "7731", "changed_on": "2025-11-02"}],
+    "buyer_email": "dsouza@meridian.example"
+  },
+  {
+    "vendor_id": "V-204", "legal_name": "Solstice Facility Services Pvt Ltd",
+    "aliases": ["Solstice Facility Services", "Solstice FM"],
+    "tax_id": "07AAFCS5513R1Z6", "status": "approved", "payment_terms": "NET30",
+    "default_currency": "INR", "domains": ["solsticefm.example"],
+    "bank": {"account_last4": "5521", "ifsc": "SBIN0012345",
+             "holder_name": "Solstice Facility Services Pvt Ltd", "verified_on": "2024-12-15"},
+    "bank_history": [{"account_last4": "5521", "changed_on": "2024-12-15"}],
+    "buyer_email": "rmenon@meridian.example"
+  },
+  {
+    "vendor_id": "V-205", "legal_name": "Kestrel Interiors",
+    "aliases": ["Kestrel"],
+    "tax_id": "27AAGCK8820L1Z2", "status": "pending", "payment_terms": "NET30",
+    "default_currency": "INR", "domains": ["kestrel.example"],
+    "bank": {"account_last4": "6612", "ifsc": "KKBK0005511",
+             "holder_name": "Kestrel Interiors", "verified_on": "2026-11-20"},
+    "bank_history": [{"account_last4": "6612", "changed_on": "2026-11-20"}],
+    "buyer_email": "skulkarni@meridian.example"
+  }
+]

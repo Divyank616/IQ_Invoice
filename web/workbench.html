@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Workbench — review</title>
+<link rel="stylesheet" href="/static/ap.css">
+</head>
+<body>
+<div class="chrome">
+  <div class="logo">AP Workbench<em>reviewer</em></div>
+  <nav>
+    <a href="/">Board</a>
+    <a href="/workbench" class="on">Workbench</a>
+    <a href="/policy">Policy</a>
+  </nav>
+  <div class="right">
+    <span class="pill" id="score">—</span>
+    <span class="pill" id="pv">policy …</span>
+  </div>
+</div>
+
+<div class="wb">
+  <div class="rail">
+    <h2 class="sec">Queue</h2>
+    <div id="rail"></div>
+  </div>
+
+  <div class="docpane" id="docpane">
+    <div class="docbar">
+      <span style="font-weight:600" id="docname">—</span>
+      <span style="color:var(--muted);font-size:12px" id="docmeta"></span>
+      <div class="seg" style="margin-left:auto">
+        <button data-ov="all" class="on">All fields</button>
+        <button data-ov="low">Low confidence</button>
+        <button data-ov="off">Off</button>
+      </div>
+      <a class="btn" id="pdflink" target="_blank">Original PDF</a>
+    </div>
+    <div id="pages"></div>
+  </div>
+
+  <div class="inspect">
+    <div class="tabs">
+      <button data-tab="fields" class="on">Fields</button>
+      <button data-tab="recon">Reconciliation</button>
+      <button data-tab="risk">Risk</button>
+      <button data-tab="activity">Activity</button>
+    </div>
+    <div class="tabbody" id="tabbody"></div>
+    <div class="actionbar" id="actionbar"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/static/workbench.js"></script>
+</body>
+</html>

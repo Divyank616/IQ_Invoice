@@ -1,0 +1,17 @@
+{
+  "version": "2026.12.01",
+  "weights": {
+    "S01": 40, "S02": 25, "S03": 45, "S04": 60,
+    "S05": 70, "S06": 35, "S07": 40, "S08": 40,
+    "S09": 25, "S10": 30, "S11": 35, "S12": 20
+  },
+  "bands": { "clear": 15, "light": 40, "review": 70 },
+  "overrides": {
+    "bank_mismatch_blocks": true,
+    "unapproved_vendor_never_posts": true
+  },
+  "tolerance": { "pct": 2.0, "absolute": 500.0 },
+  "extraction_confidence_floor": 0.75,
+  "fuzzy": { "vendor": 92, "line": 80 },
+  "anomaly": { "min_history": 3, "multiple": 5.0 }
+}

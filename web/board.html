@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP Workbench — queues</title>
+<link rel="stylesheet" href="/static/ap.css">
+</head>
+<body>
+<div class="chrome">
+  <div class="logo">AP Workbench<em>accounts payable queue</em></div>
+  <nav>
+    <a href="/" class="on">Board</a>
+    <a href="/workbench">Workbench</a>
+    <a href="/policy">Policy</a>
+  </nav>
+  <div class="right">
+    <span class="pill" id="pv">policy …</span>
+    <input type="file" id="file" accept="application/pdf" hidden>
+    <button id="upload">Upload invoice</button>
+    <button id="reset">Reset demo</button>
+  </div>
+</div>
+
+<div class="page">
+  <div class="metrics" id="metrics"></div>
+
+  <h2 class="sec" style="margin-top:20px">Run a prepared invoice</h2>
+  <div id="samples" style="display:flex;gap:7px;flex-wrap:wrap"></div>
+
+  <div class="board" id="board"></div>
+
+  <div class="panels">
+    <div class="panel">
+      <h2 class="sec">Exceptions by signal</h2>
+      <p style="font-size:12px;color:var(--muted);margin:0 0 12px">
+        What the queue is actually made of. If one signal dominates, that is a
+        conversation with procurement, not a backlog to work through.
+      </p>
+      <div class="bars" id="bars"></div>
+    </div>
+    <div class="panel">
+      <h2 class="sec">Top signals by vendor</h2>
+      <table class="t"><thead><tr><th>Signal</th><th>Vendor</th><th class="num">Count</th></tr></thead>
+      <tbody id="byvendor"></tbody></table>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:12px">
+    <h2 class="sec">Purchase orders — live balances</h2>
+    <table class="t"><thead><tr><th>PO</th><th>Status</th><th class="num">Lines</th>
+      <th class="num">Remaining balance</th><th>Detail</th></tr></thead>
+      <tbody id="pos"></tbody></table>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="/static/board.js"></script>
+</body>
+</html>
